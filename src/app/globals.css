@@ -46,75 +46,55 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  
+  /* Windows 2000 Colors */
+  --color-win-titlebar: #0A246A;
+  --color-win-titlebar-inactive: #808080;
+  --color-win-silver: #D4D0C8;
+  --color-win-dark-border: #404040;
+  --color-win-light-border: #FFFFFF;
+  --color-win-button-face: #D4D0C8;
+  --color-win-button-highlight: #FFFFFF;
+  --color-win-button-shadow: #808080;
+  --color-win-button-dark-shadow: #404040;
+  --color-win-taskbar: #D4D0C8;
+  --color-win-start: #008080;
+  --color-win-desktop: #3A6EA5;
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --background: #3A6EA5;
+  --foreground: #000000;
+  --card: #D4D0C8;
+  --card-foreground: #000000;
+  --popover: #D4D0C8;
+  --popover-foreground: #000000;
+  --primary: #0A246A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #D4D0C8;
+  --secondary-foreground: #000000;
+  --muted: #C0C0C0;
+  --muted-foreground: #404040;
+  --accent: #008080;
+  --accent-foreground: #FFFFFF;
+  --destructive: #C00000;
+  --border: #808080;
+  --input: #FFFFFF;
+  --ring: #0A246A;
+  --chart-1: #0A246A;
+  --chart-2: #008080;
+  --chart-3: #808080;
+  --chart-4: #C0C0C0;
+  --chart-5: #D4D0C8;
+  --radius: 0px;
+  --sidebar: #D4D0C8;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #0A246A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #008080;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #808080;
+  --sidebar-ring: #0A246A;
 }
 
 @layer base {
@@ -127,4 +107,214 @@
   html {
     @apply font-sans;
   }
+}
+
+/* Windows 2000 Classic UI Styles */
+.win-button {
+  background: #D4D0C8;
+  border-width: 2px;
+  border-style: solid;
+  border-top-color: #FFFFFF;
+  border-left-color: #FFFFFF;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  box-shadow: inset 1px 1px 0 #DFDFDF, inset -1px -1px 0 #808080;
+  padding: 4px 16px;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  min-width: 75px;
+}
+
+.win-button:active {
+  border-top-color: #404040;
+  border-left-color: #404040;
+  border-right-color: #FFFFFF;
+  border-bottom-color: #FFFFFF;
+  box-shadow: inset -1px -1px 0 #DFDFDF, inset 1px 1px 0 #808080;
+}
+
+.win-inset {
+  border-width: 2px;
+  border-style: solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #FFFFFF;
+  border-bottom-color: #FFFFFF;
+  box-shadow: inset 1px 1px 0 #404040;
+}
+
+.win-outset {
+  border-width: 2px;
+  border-style: solid;
+  border-top-color: #FFFFFF;
+  border-left-color: #FFFFFF;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  box-shadow: inset -1px -1px 0 #808080;
+}
+
+.win-titlebar {
+  background: linear-gradient(to right, #0A246A, #A6CAF0);
+  color: white;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-weight: bold;
+  font-size: 11px;
+  padding: 3px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.win-titlebar-button {
+  width: 16px;
+  height: 14px;
+  background: #D4D0C8;
+  border-width: 1px;
+  border-style: solid;
+  border-top-color: #FFFFFF;
+  border-left-color: #FFFFFF;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-family: 'Marlett', sans-serif;
+  cursor: pointer;
+}
+
+.win-titlebar-button:active {
+  border-top-color: #404040;
+  border-left-color: #404040;
+  border-right-color: #FFFFFF;
+  border-bottom-color: #FFFFFF;
+}
+
+.win-window {
+  background: #D4D0C8;
+  border-width: 3px;
+  border-style: solid;
+  border-top-color: #DFDFDF;
+  border-left-color: #DFDFDF;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  box-shadow: 1px 1px 0 #000000;
+}
+
+.win-menu-bar {
+  background: #D4D0C8;
+  border-bottom: 1px solid #808080;
+  padding: 2px 0;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+}
+
+.win-menu-item {
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.win-menu-item:hover {
+  background: #0A246A;
+  color: white;
+}
+
+.win-status-bar {
+  background: #D4D0C8;
+  border-top: 1px solid #FFFFFF;
+  padding: 2px 4px;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+  display: flex;
+}
+
+.win-status-section {
+  border-width: 1px;
+  border-style: solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #FFFFFF;
+  border-bottom-color: #FFFFFF;
+  padding: 1px 4px;
+  margin-right: 2px;
+}
+
+.win-taskbar {
+  background: #D4D0C8;
+  border-top-width: 2px;
+  border-top-style: solid;
+  border-top-color: #FFFFFF;
+  padding: 2px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.win-start-button {
+  background: #D4D0C8;
+  border-width: 2px;
+  border-style: solid;
+  border-top-color: #FFFFFF;
+  border-left-color: #FFFFFF;
+  border-right-color: #404040;
+  border-bottom-color: #404040;
+  padding: 2px 6px;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-weight: bold;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.win-start-button:active {
+  border-top-color: #404040;
+  border-left-color: #404040;
+  border-right-color: #FFFFFF;
+  border-bottom-color: #FFFFFF;
+}
+
+.win-tray {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-width: 1px;
+  border-style: solid;
+  border-top-color: #808080;
+  border-left-color: #808080;
+  border-right-color: #FFFFFF;
+  border-bottom-color: #FFFFFF;
+  padding: 2px 8px;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+}
+
+.win-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.win-icon:hover {
+  background: rgba(10, 36, 106, 0.3);
+}
+
+.win-icon-selected {
+  background: rgba(10, 36, 106, 0.5);
+}
+
+.win-icon-label {
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  font-size: 11px;
+  color: white;
+  text-shadow: 1px 1px 1px #000000;
+  text-align: center;
+  margin-top: 2px;
 }
